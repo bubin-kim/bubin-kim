@@ -17,7 +17,6 @@
 - 🎓 의료 AI(Medical AI)에 관심이 많은 학부생입니다.
 - 🎧 오디오 데이터셋 구축, 신호처리, 전처리·분석을 공부하고 있습니다.
 - 🚀 Vercel + Railway로 풀스택 서버를 직접 개발·배포한 경험이 있습니다.
-- 📫 EMAIL: bubin304@gmail.com
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:F4C6C6,50:C9A9D9,100:A9D9D9&height=3"/>
 
