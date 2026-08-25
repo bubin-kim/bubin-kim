@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Bubin Kim</h1>
+<h1 align="center">Hi, I'm Bubin Kim</h1>
 <p align="center">Medical AI · Audio & Signal Processing</p>
 
 <p align="center">
