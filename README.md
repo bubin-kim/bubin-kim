@@ -94,13 +94,13 @@
   </tr>
   <tr>
     <td width="830">
-      <strong>⚽ K리그 2026 최종 순위 예측</strong><br/>
+      <strong>⚽ K리그1 2026 최종 순위 예측</strong><br/>
       Python으로 EDA·통계분석·모델링을 수행하고 본선 발표를 맡았습니다.
     </td>
   </tr>
   <tr>
     <td width="830">
-      <strong>🤟 한글 지문자 인식 학습 웹앱</strong><br/>
+      <strong>✊🏼 한글 지문자 인식 학습 웹앱</strong><br/>
       MediaPipe Hands와 MLP 기반 웹앱의 데이터 수집부터 개발까지 주도했습니다.
     </td>
   </tr>
